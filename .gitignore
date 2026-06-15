@@ -1,7 +1,7 @@
-# Secretos — NUNCA subir a GitHub
+# Secrets — JAMAIS sur GitHub
 .env
 
-# Base de datos local
+# Base de données locale
 *.db
 *.sqlite
 *.sqlite3
@@ -9,7 +9,6 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
 .venv/
 venv/
 env/
@@ -17,17 +16,9 @@ env/
 dist/
 build/
 
-# Knowledge (archivos privados del negocio)
+# Knowledge (fichiers privés du business)
 knowledge/*
 !knowledge/.gitkeep
-
-# Archivos generados por Claude Code durante onboarding
-agent/
-config/
-tests/
-requirements.txt
-Dockerfile
-docker-compose.yml
 
 # Session state
 config/session.yaml
@@ -42,9 +33,3 @@ Thumbs.db
 *.swp
 *.swo
 *~
-
-# Docker
-.dockerignore
-
-# Node (si se usa para Claude Code)
-node_modules/
